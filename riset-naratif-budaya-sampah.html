@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Narasi, Budaya, Agama & Psikologi Sosial — Waste Management Boyolali</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:     #F9F6F0;
+  --ink:    #1C1917;
+  --warm:   #292524;
+  --mid:    #57534E;
+  --muted:  #A8A29E;
+  --rule:   #E7E5E4;
+  --white:  #FFFFFF;
+  --smoke:  #F5F5F4;
+
+  --film:   #DC2626;   /* deep red — cinema */
+  --cult:   #B45309;   /* amber brown — culture */
+  --reli:   #0F766E;   /* teal — sacred */
+  --soc:    #4F46E5;   /* indigo — social */
+  --psy:    #9333EA;   /* violet — psych */
+  --cont:   #0369A1;   /* ocean — content */
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Outfit',sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.65;
+  font-size:14px;
+}
+
+/* ── NAV ── */
+nav{
+  position:sticky;top:0;z-index:300;
+  background:var(--warm);
+  height:50px;display:flex;align-items:center;
+  padding:0 44px;border-bottom:2px solid var(--film);
+}
+.nb{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;
+  color:#44403C;padding-right:18px;border-right:1px solid #292524;margin-right:16px;white-space:nowrap;}
+.nlinks{display:flex;gap:2px;flex:1;overflow:hidden;}
+.nl{font-size:9px;font-weight:600;letter-spacing:.08em;color:rgba(255,255,255,.35);
+  padding:5px 11px;border-radius:3px;text-decoration:none;transition:all .15s;white-space:nowrap;}
+.nl:hover{color:#fff;background:rgba(255,255,255,.08);}
+.nl.on{color:#fff;background:var(--film);}
+.nr{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:9px;color:#292524;}
+
+/* ── COVER ── */
+.cover{
+  min-height:100vh;background:var(--warm);
+  display:flex;flex-direction:column;
+  padding:80px 64px 0;position:relative;overflow:hidden;
+}
+.cvbg{
+  position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 50% 60% at 90% 10%,rgba(220,38,38,.2) 0%,transparent 60%),
+    radial-gradient(ellipse 35% 50% at 5% 80%,rgba(79,70,229,.15) 0%,transparent 55%),
+    radial-gradient(ellipse 30% 40% at 50% 60%,rgba(15,118,110,.1) 0%,transparent 55%);
+}
+.cv-inner{position:relative;z-index:1;flex:1;}
+.ey-cover{
+  font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--film);margin-bottom:20px;
+  display:flex;align-items:center;gap:12px;
+}
+.ey-cover::before{content:'';width:32px;height:1px;background:var(--film);}
+h1.cvh{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(48px,7vw,92px);line-height:.92;
+  color:#fff;letter-spacing:-.02em;margin-bottom:20px;
+}
+h1.cvh em{font-style:italic;color:rgba(255,255,255,.3);}
+.cv-desc{
+  font-size:14px;color:rgba(255,255,255,.45);
+  max-width:600px;line-height:1.8;font-weight:300;margin-bottom:36px;
+}
+.cv-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:64px;}
+.cvp{
+  font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.1em;
+  border:1px solid #292524;color:#44403C;padding:5px 14px;border-radius:2px;
+}
+/* cover grid stats */
+.cv-stats{
+  display:grid;grid-template-columns:repeat(5,1fr);gap:1px;
+  background:#292524;border-top:1px solid #292524;
+}
+.cvs{background:var(--warm);padding:22px 20px;}
+.cvs-n{
+  font-family:'Cormorant Garamond',serif;
+  font-size:38px;font-weight:700;line-height:1;margin-bottom:5px;
+}
+.cvs-l{font-size:10px;color:#44403C;line-height:1.45;font-weight:500;}
+
+/* ── SECTION ── */
+section{padding:72px 64px;}
+section.alt{background:#F0EDE6;}
+section.dark{background:var(--warm);}
+
+.ey{
+  font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.22em;
+  text-transform:uppercase;margin-bottom:14px;
+  display:flex;align-items:center;gap:10px;
+}
+.ey::before{content:'';width:24px;height:1px;flex-shrink:0;}
+
+h2.st{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(28px,3.5vw,48px);
+  color:var(--ink);line-height:1.0;letter-spacing:-.01em;margin-bottom:10px;
+}
+h2.st em{font-style:italic;color:var(--mid);}
+h2.st-w{color:#fff;}
+
+.sl{font-size:14px;color:var(--mid);line-height:1.8;max-width:700px;margin-bottom:44px;font-weight:300;}
+.sl-w{color:rgba(255,255,255,.45);}
+
+/* tag */
+.tag{display:inline-block;font-size:8px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:3px 8px;border-radius:2px;}
+.tf{background:rgba(220,38,38,.1);color:var(--film);}
+.tc{background:rgba(180,83,9,.1);color:var(--cult);}
+.tr{background:rgba(15,118,110,.1);color:var(--reli);}
+.ts{background:rgba(79,70,229,.1);color:var(--soc);}
+.tp{background:rgba(147,51,234,.1);color:var(--psy);}
+.tco{background:rgba(3,105,161,.1);color:var(--cont);}
+
+/* ── PILLARS ── */
+.pillar-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1px;background:var(--rule);
+  border:1px solid var(--rule);border-radius:10px;overflow:hidden;
+}
+.pillar{background:var(--white);padding:0;}
+.pl-head{padding:20px 22px;color:#fff;}
+.pl-head-icon{font-size:28px;margin-bottom:10px;}
+.pl-head-tag{font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.16em;opacity:.6;text-transform:uppercase;margin-bottom:6px;}
+.pl-head-title{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;line-height:1.2;}
+.pl-body{padding:18px 22px;display:flex;flex-direction:column;gap:8px;}
+.pl-item{
+  font-size:11px;color:var(--mid);line-height:1.55;
+  display:flex;gap:7px;align-items:flex-start;
+  padding:8px 10px;background:var(--smoke);border-radius:5px;
+}
+.pl-item::before{content:'→';font-size:10px;color:var(--muted);flex-shrink:0;margin-top:2px;}
+.pl-sub{font-size:9px;color:var(--muted);margin-top:3px;font-style:italic;}
+
+/* ── FILM SECTION ── */
+.film-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.film-card{
+  background:var(--white);border:1px solid var(--rule);
+  border-radius:10px;overflow:hidden;
+}
+.film-head{
+  padding:20px 22px;
+  display:flex;align-items:flex-start;gap:14px;
+}
+.film-num{
+  font-family:'Cormorant Garamond',serif;
+  font-size:42px;font-weight:700;line-height:1;
+  flex-shrink:0;
+}
+.film-title{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;color:var(--ink);line-height:1.2;margin-bottom:5px;}
+.film-sub{font-size:10px;color:var(--muted);font-weight:500;line-height:1.5;}
+.film-body{padding:16px 22px;border-top:1px solid var(--rule);}
+.film-row{
+  display:flex;gap:8px;align-items:flex-start;
+  padding:7px 0;border-bottom:1px solid var(--smoke);
+  font-size:11px;color:var(--mid);line-height:1.55;
+}
+.film-row:last-child{border-bottom:none;}
+.film-row::before{content:'◆';font-size:6px;color:var(--muted);flex-shrink:0;margin-top:4px;}
+.film-foot{
+  padding:12px 22px;background:var(--smoke);
+  display:flex;align-items:center;justify-content:space-between;
+}
+
+/* ── CONTENT TYPE MATRIX ── */
+.ct-matrix{
+  display:grid;grid-template-columns:180px 1fr;
+  gap:1px;background:var(--rule);
+  border:1px solid var(--rule);border-radius:10px;overflow:hidden;
+}
+.ct-row-head{
+  padding:12px 16px;background:var(--warm);
+  font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.12em;
+  text-transform:uppercase;color:rgba(255,255,255,.4);
+}
+.ct-label{
+  padding:16px 18px;background:var(--smoke);
+  display:flex;flex-direction:column;gap:4px;
+  border-bottom:1px solid var(--rule);
+}
+.ct-label:last-of-type{border-bottom:none;}
+.ct-label strong{font-size:13px;font-weight:700;color:var(--ink);}
+.ct-label span{font-size:9px;color:var(--muted);}
+.ct-content{
+  padding:16px 20px;background:var(--white);
+  border-bottom:1px solid var(--rule);
+  display:flex;flex-direction:column;gap:8px;
+}
+.ct-content:last-child{border-bottom:none;}
+.ct-item{
+  font-size:11px;color:var(--mid);line-height:1.6;
+  display:flex;gap:10px;align-items:flex-start;
+}
+.ct-item-icon{font-size:13px;flex-shrink:0;width:20px;}
+.ct-item-body strong{font-size:11px;font-weight:700;color:var(--ink);}
+.ct-item-body p{font-size:10px;color:var(--muted);margin-top:2px;line-height:1.55;}
+
+/* ── CULTURAL TABLE ── */
+.cult-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+.cult-card{
+  background:var(--white);border:1px solid var(--rule);
+  border-radius:10px;overflow:hidden;
+}
+.cult-head{padding:18px 20px;}
+.cult-icon{font-size:24px;margin-bottom:8px;}
+.cult-title{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700;color:#fff;line-height:1.2;}
+.cult-sub{font-size:9px;color:rgba(255,255,255,.55);margin-top:4px;font-family:'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;}
+.cult-body{padding:16px 20px;display:flex;flex-direction:column;gap:7px;}
+.cult-row{
+  font-size:11px;color:var(--mid);line-height:1.6;
+  display:flex;gap:8px;align-items:flex-start;
+  padding:6px 10px;background:var(--smoke);border-radius:4px;
+}
+.cult-row::before{content:'·';font-size:16px;color:var(--muted);flex-shrink:0;line-height:1.2;}
+.cult-foot{
+  padding:10px 20px;border-top:1px solid var(--rule);
+  font-size:9px;color:var(--muted);font-style:italic;
+}
+
+/* ── RELIGION SECTION ── */
+.reli-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;}
+.rc{
+  background:var(--white);border:1px solid var(--rule);
+  border-radius:10px;padding:20px 18px;
+}
+.rc-icon{font-size:28px;margin-bottom:10px;}
+.rc-title{font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:700;color:var(--ink);margin-bottom:6px;line-height:1.2;}
+.rc-quote{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:13px;color:var(--reli);line-height:1.65;
+  padding:10px 14px;background:rgba(15,118,110,.06);
+  border-left:2px solid var(--reli);border-radius:0 5px 5px 0;
+  margin-bottom:12px;
+}
+.rc-list{display:flex;flex-direction:column;gap:6px;}
+.rc-item{
+  font-size:11px;color:var(--mid);line-height:1.55;
+  display:flex;gap:7px;align-items:flex-start;
+}
+.rc-item::before{content:'→';color:var(--reli);font-size:10px;flex-shrink:0;margin-top:2px;}
+
+/* ── PSYCHOLOGY ── */
+.psy-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.psy-card{
+  background:var(--white);border:1px solid var(--rule);
+  border-radius:10px;overflow:hidden;
+}
+.psy-head{padding:20px 22px;}
+.psy-theory{
+  font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:6px;
+}
+.psy-title{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;color:var(--ink);line-height:1.2;margin-bottom:6px;}
+.psy-desc{font-size:11px;color:var(--mid);line-height:1.65;}
+.psy-body{padding:16px 22px;border-top:1px solid var(--rule);display:flex;flex-direction:column;gap:7px;}
+.psy-app{
+  display:flex;gap:10px;align-items:flex-start;
+  padding:8px 12px;background:var(--smoke);border-radius:5px;
+}
+.psy-app-icon{font-size:14px;flex-shrink:0;}
+.psy-app-text{font-size:11px;color:var(--mid);line-height:1.55;}
+.psy-app-text strong{color:var(--ink);font-size:11px;}
+.psy-foot{
+  padding:10px 22px;background:var(--smoke);
+  font-size:9px;color:var(--muted);border-top:1px solid var(--rule);
+}
+
+/* ── SOCIAL APPROACH ── */
+.soc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.sc{
+  background:var(--white);border:1px solid var(--rule);
+  border-radius:10px;padding:20px 18px;
+  border-top:3px solid var(--soc);
+}
+.sc.sr{border-top-color:var(--reli);}
+.sc.sp{border-top-color:var(--psy);}
+.sc.sc2{border-top-color:var(--cult);}
+.sc.sf{border-top-color:var(--film);}
+.sc-icon{font-size:24px;margin-bottom:10px;}
+.sc-title{font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:700;color:var(--ink);margin-bottom:6px;line-height:1.2;}
+.sc-list{display:flex;flex-direction:column;gap:5px;}
+.sc-item{font-size:11px;color:var(--mid);line-height:1.5;display:flex;gap:6px;align-items:flex-start;}
+.sc-item::before{content:'–';color:var(--muted);flex-shrink:0;}
+
+/* ── INTEGRATED MATRIX ── */
+.matrix-wrap{background:var(--white);border:1px solid var(--rule);border-radius:10px;overflow:hidden;}
+table.mx{width:100%;border-collapse:collapse;}
+.mx thead tr{background:var(--warm);}
+.mx th{padding:12px 16px;font-size:9px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.5);text-align:left;}
+.mx tbody tr{border-bottom:1px solid var(--rule);transition:background .12s;}
+.mx tbody tr:hover{background:var(--smoke);}
+.mx tbody tr:last-child{border-bottom:none;}
+.mx td{padding:13px 16px;font-size:12px;color:var(--ink);vertical-align:top;}
+.mx td.ap{font-weight:700;font-size:13px;}
+.mx td.sm{font-size:11px;color:var(--mid);line-height:1.6;}
+.mx td.md{font-size:11px;color:var(--mid);line-height:1.6;}
+.mx td.msg{font-size:11px;color:var(--mid);line-height:1.6;font-style:italic;}
+.mx tr.grp td{background:var(--smoke);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:8px 16px;}
+
+/* ── OUTPUT ── */
+.og{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.oc{background:var(--white);border:1px solid var(--rule);border-radius:10px;padding:20px 18px;}
+.oc-n{font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:700;line-height:1;margin-bottom:8px;}
+.oc-title{font-size:13px;font-weight:700;color:var(--ink);margin-bottom:6px;}
+.oc-desc{font-size:11px;color:var(--mid);line-height:1.65;}
+
+/* ── FOOTER ── */
+footer{background:var(--warm);padding:26px 64px;display:flex;align-items:center;justify-content:space-between;}
+footer p{font-size:11px;color:#292524;}
+footer span{font-family:'JetBrains Mono',monospace;font-size:9px;color:#292524;}
+
+::-webkit-scrollbar{width:4px;}
+::-webkit-scrollbar-thumb{background:#44403C;border-radius:2px;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nb">Narasi · Budaya · Agama · Psikologi Sosial</div>
+  <div class="nlinks">
+    <a class="nl on" href="#cover">Pengantar</a>
+    <a class="nl" href="#pilar">5 Pilar</a>
+    <a class="nl" href="#film">Film &amp; Konten</a>
+    <a class="nl" href="#budaya">Budaya Lokal</a>
+    <a class="nl" href="#agama">Agama</a>
+    <a class="nl" href="#psikologi">Psikologi</a>
+    <a class="nl" href="#sosial">Sosial</a>
+    <a class="nl" href="#matrix">Matriks Integrasi</a>
+    <a class="nl" href="#output">Output</a>
+  </div>
+  <div class="nr">BRIN Pilot · Boyolali · 2025–26</div>
+</nav>
+
+<!-- COVER -->
+<div class="cover" id="cover">
+  <div class="cvbg"></div>
+  <div class="cv-inner">
+    <div class="ey-cover">Riset Narasi, Budaya, Agama &amp; Psikologi — Departemen Komunikasi · Boyolali</div>
+    <h1 class="cvh">
+      Film. Konten.<br>
+      <em>Budaya. Agama.</em><br>
+      Psikologi Sosial.
+    </h1>
+    <p class="cv-desc">
+      Perubahan perilaku masyarakat terhadap sampah tidak cukup dengan informasi
+      dan larangan. Ia harus menyentuh identitas, keyakinan, emosi, dan norma sosial.
+      Riset ini memetakan bagaimana narasi, seni, budaya, agama, dan mekanisme
+      psikologis bekerja — dan bagaimana semua itu digunakan sebagai kendaraan
+      komunikasi yang mengubah perilaku nyata di Boyolali.
+    </p>
+    <div class="cv-pills">
+      <div class="cvp">Sinema &amp; Dokumenter</div>
+      <div class="cvp">Konten Naratif</div>
+      <div class="cvp">Kearifan Lokal Jawa</div>
+      <div class="cvp">Komunikasi Agama</div>
+      <div class="cvp">Psikologi Perubahan Perilaku</div>
+      <div class="cvp">Norma Sosial</div>
+      <div class="cvp">Teori Nudge</div>
+      <div class="cvp">BRIN Evidence</div>
+    </div>
+  </div>
+  <div class="cv-stats">
+    <div class="cvs">
+      <div class="cvs-n" style="color:var(--film);">5</div>
+      <div class="cvs-l">Pilar pendekatan<br>narasi &amp; budaya</div>
+    </div>
+    <div class="cvs">
+      <div class="cvs-n" style="color:var(--cult);">7</div>
+      <div class="cvs-l">Format konten<br>berbasis narasi</div>
+    </div>
+    <div class="cvs">
+      <div class="cvs-n" style="color:var(--reli);">6</div>
+      <div class="cvs-l">Pendekatan<br>keagamaan</div>
+    </div>
+    <div class="cvs">
+      <div class="cvs-n" style="color:var(--soc);">8</div>
+      <div class="cvs-l">Teori psikologi<br>sosial terapan</div>
+    </div>
+    <div class="cvs">
+      <div class="cvs-n" style="color:var(--psy);">12</div>
+      <div class="cvs-l">Deliverable<br>riset akhir</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 5 PILAR ══ -->
+<section id="pilar">
+  <div class="ey" style="color:var(--film);"><span style="background:var(--film);"></span>01 — Fondasi Riset</div>
+  <h2 class="st">Mengapa 5 pilar ini<br><em>tidak bisa dilewati?</em></h2>
+  <p class="sl">
+    Fakta riset komunikasi lingkungan: <strong>komunikasi personal dan berbasis narasi
+    mengubah perilaku jauh lebih efektif daripada informasi faktual atau larangan.</strong>
+    Warga Boyolali tidak kekurangan informasi tentang bahaya sampah —
+    mereka kekurangan cerita, identitas, dan alasan budaya-spiritual
+    untuk bertindak berbeda.
+  </p>
+
+  <div class="pillar-grid">
+    <!-- FILM -->
+    <div class="pillar">
+      <div class="pl-head" style="background:var(--film);">
+        <div class="pl-head-icon">🎬</div>
+        <div class="pl-head-tag">Pilar 01</div>
+        <div class="pl-head-title">Film &amp; Konten Naratif</div>
+      </div>
+      <div class="pl-body">
+        <div class="pl-item">
+          Cerita mengubah otak — bukan data
+          <div class="pl-sub">Narrative transportation theory: penonton yang terbawa cerita mengadopsi nilai tokoh</div>
+        </div>
+        <div class="pl-item">
+          Dokumenter sebagai evidence BRIN
+          <div class="pl-sub">Film "sebelum-sesudah" adalah bukti dampak yang paling meyakinkan untuk funder &amp; kebijakan</div>
+        </div>
+        <div class="pl-item">
+          Kisah pemulung &amp; warga sebagai hero, bukan korban
+          <div class="pl-sub">Framing heroik menggeser stigma menjadi kebanggaan</div>
+        </div>
+        <div class="pl-item">
+          Short-form content: TikTok, Reels
+          <div class="pl-sub">Emotional hooks dalam 15–60 detik untuk generasi muda</div>
+        </div>
+      </div>
+    </div>
+    <!-- BUDAYA -->
+    <div class="pillar">
+      <div class="pl-head" style="background:var(--cult);">
+        <div class="pl-head-icon">🏺</div>
+        <div class="pl-head-tag">Pilar 02</div>
+        <div class="pl-head-title">Kearifan Lokal &amp; Budaya Jawa</div>
+      </div>
+      <div class="pl-body">
+        <div class="pl-item">
+          Konsep Jawa tentang kebersihan &amp; keselarasan
+          <div class="pl-sub">"Resik" bukan hanya fisik — ia menyangkut tatanan sosial dan kosmologis</div>
+        </div>
+        <div class="pl-item">
+          Gotong royong sebagai infrastruktur sosial pengelolaan sampah
+          <div class="pl-sub">Bukan program baru — reaktivasi sistem yang sudah ada</div>
+        </div>
+        <div class="pl-item">
+          Seni tradisi sebagai medium: wayang, campursari, ketoprak
+          <div class="pl-sub">Pesan sampah lewat pagelaran yang sudah ditonton warga</div>
+        </div>
+        <div class="pl-item">
+          Filosofi Boyolali "Tersenyum" sebagai identity anchor
+          <div class="pl-sub">Lingkungan bersih sebagai bagian dari identitas daerah</div>
+        </div>
+      </div>
+    </div>
+    <!-- AGAMA -->
+    <div class="pillar">
+      <div class="pl-head" style="background:var(--reli);">
+        <div class="pl-head-icon">🕌</div>
+        <div class="pl-head-tag">Pilar 03</div>
+        <div class="pl-head-title">Pendekatan Keagamaan</div>
+      </div>
+      <div class="pl-body">
+        <div class="pl-item">
+          Islam &amp; kebersihan: "An-Nadhafatu minal iman"
+          <div class="pl-sub">Mayoritas warga Boyolali Muslim — kebersihan adalah bagian iman</div>
+        </div>
+        <div class="pl-item">
+          Fatwa lingkungan &amp; khutbah Jumat sebagai kanal kebijakan
+          <div class="pl-sub">Masjid adalah media massa yang paling merata penetrasinya</div>
+        </div>
+        <div class="pl-item">
+          Tafsir ekologi: manusia sebagai khalifah penjaga bumi
+          <div class="pl-sub">Sampah = amanah yang tidak dijaga = dosa ekologis</div>
+        </div>
+        <div class="pl-item">
+          Komunitas pesantren &amp; madrasah sebagai agen
+          <div class="pl-sub">Santri sebagai influencer organik di komunitas desa</div>
+        </div>
+      </div>
+    </div>
+    <!-- PSIKOLOGI -->
+    <div class="pillar">
+      <div class="pl-head" style="background:var(--psy);">
+        <div class="pl-head-icon">🧠</div>
+        <div class="pl-head-tag">Pilar 04</div>
+        <div class="pl-head-title">Psikologi Perubahan Perilaku</div>
+      </div>
+      <div class="pl-body">
+        <div class="pl-item">
+          Theory of Planned Behavior: niat → sikap → norma → kontrol
+          <div class="pl-sub">Gap antara "tahu bahwa memilah sampah itu baik" dan "benar-benar memilah"</div>
+        </div>
+        <div class="pl-item">
+          Nudge theory: desain lingkungan yang mendorong pilihan baik
+          <div class="pl-sub">Tempat sampah terpisah + label visual = perilaku otomatis</div>
+        </div>
+        <div class="pl-item">
+          Social proof &amp; norma deskriptif
+          <div class="pl-sub">"80% tetangga Anda sudah memilah sampah" lebih efektif dari seruan moral</div>
+        </div>
+        <div class="pl-item">
+          Loss aversion: framing kehilangan lebih kuat dari keuntungan
+          <div class="pl-sub">"Kita kehilangan X miliar dari sampah yang tidak didaur ulang"</div>
+        </div>
+      </div>
+    </div>
+    <!-- SOSIAL -->
+    <div class="pillar">
+      <div class="pl-head" style="background:var(--soc);">
+        <div class="pl-head-icon">🤝</div>
+        <div class="pl-head-tag">Pilar 05</div>
+        <div class="pl-head-title">Dinamika Sosial &amp; Komunitas</div>
+      </div>
+      <div class="pl-body">
+        <div class="pl-item">
+          Peer influence &amp; referent group: siapa yang ditiru warga
+          <div class="pl-sub">Tetangga yang respek ≠ pejabat yang memerintah</div>
+        </div>
+        <div class="pl-item">
+          Collective identity &amp; rasa malu/bangga komunitas
+          <div class="pl-sub">Kampung bersih = identitas kolektif yang diinginkan</div>
+        </div>
+        <div class="pl-item">
+          Gamifikasi sosial: kompetisi RT/RW terbersih
+          <div class="pl-sub">Mengaktifkan motivasi sosial bukan hanya individu</div>
+        </div>
+        <div class="pl-item">
+          Peran perempuan sebagai agen perubahan rumah tangga
+          <div class="pl-sub">Ibu rumah tangga adalah pengambil keputusan pengelolaan sampah</div>
+        </div>
+      </div>
+    </div>
+    <!-- INTEGRASI -->
+    <div class="pillar" style="background:var(--smoke);">
+      <div class="pl-head" style="background:var(--warm);">
+        <div class="pl-head-icon">🔗</div>
+        <div class="pl-head-tag">Integrasi</div>
+        <div class="pl-head-title">Mengapa Semua Harus Terpadu?</div>
+      </div>
+      <div class="pl-body">
+        <div class="pl-item">
+          Tidak ada satu pendekatan yang cukup sendiri
+          <div class="pl-sub">Film tanpa norma sosial hanya menghibur. Agama tanpa sistem tidak mengubah kebiasaan.</div>
+        </div>
+        <div class="pl-item">
+          Efek penguatan silang (cross-reinforcement)
+          <div class="pl-sub">Pesan yang sama dari kiai, film, ibu PKK, dan TikTok lokal → kumulatif</div>
+        </div>
+        <div class="pl-item">
+          Riset ini memetakan titik masuk terbaik per segmen
+          <div class="pl-sub">Ibu RT: norma sosial + agama. Pemuda: film + TikTok. Petani: kearifan lokal.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FILM & KONTEN ══ -->
+<section class="alt" id="film">
+  <div class="ey" style="color:var(--film);"><span style="background:var(--film);"></span>02 — Film &amp; Konten Naratif</div>
+  <h2 class="st">Apa yang harus diproduksi,<br><em>dan mengapa cara berceritanya penting?</em></h2>
+  <p class="sl">
+    Riset ini tidak langsung memproduksi film — ia memetakan <em>cerita apa yang perlu diceritakan,
+    kepada siapa, dalam format apa</em>. Produksi hanya bisa dilakukan setelah
+    riset narratif ini selesai.
+  </p>
+
+  <div class="film-grid">
+    <!-- FILM DOKUMENTER -->
+    <div class="film-card">
+      <div class="film-head">
+        <div class="film-num" style="color:var(--film);">01</div>
+        <div>
+          <div class="film-title">Film Dokumenter Perubahan</div>
+          <div class="film-sub">Long-form · 20–45 menit · Untuk BRIN, pemerintah, festival</div>
+        </div>
+      </div>
+      <div class="film-body">
+        <div class="film-row"><strong>Arc narasi:</strong> bukan "masalah sampah" — tapi "manusia yang berubah"</div>
+        <div class="film-row">Riset tokoh: siapa pemulung yang ceritanya paling kuat? Siapa warga yang berubah paling dramatis?</div>
+        <div class="film-row">Before-after visual: ekosistem sungai, TPS, kondisi RT sebelum dan sesudah 90 hari</div>
+        <div class="film-row">Voice dari berbagai lapisan: kiai, kepala desa, ibu RT, anak sekolah, petugas</div>
+        <div class="film-row">Riset lokasi: mana yang secara visual paling kuat menceritakan isu?</div>
+        <div class="film-row">Pertanyaan riset: cerita apa yang TIDAK ingin diceritakan pemerintah tapi justru paling autentik?</div>
+      </div>
+      <div class="film-foot">
+        <span class="tag tf">BRIN Evidence</span>
+        <span style="font-size:10px;color:var(--muted);">Produksi setelah riset narratif selesai</span>
+      </div>
+    </div>
+
+    <!-- MINI SERI -->
+    <div class="film-card">
+      <div class="film-head">
+        <div class="film-num" style="color:var(--cont);">02</div>
+        <div>
+          <div class="film-title">Mini Seri Web / YouTube</div>
+          <div class="film-sub">5–10 episode · 8–15 menit/episode · Serialitas membangun kesetiaan</div>
+        </div>
+      </div>
+      <div class="film-body">
+        <div class="film-row">Format: "Pahlawan Sampah Boyolali" — satu episode, satu tokoh nyata</div>
+        <div class="film-row">Riset karakter: siapa yang paling representatif, relatable, dan inspiring per segmen audiens?</div>
+        <div class="film-row">Riset konflik dramatis: hambatan nyata apa yang dihadapi tokoh setiap harinya?</div>
+        <div class="film-row">Bahasa dan dialek: Jawa Boyolali-an vs Indonesia standar — mana yang lebih dekat?</div>
+        <div class="film-row">Distribusi: YouTube + Facebook + WA Group desa sebagai channel primer</div>
+        <div class="film-row">Measurement riset: apakah episode yang ditonton sampai selesai berkorelasi dengan perubahan perilaku?</div>
+      </div>
+      <div class="film-foot">
+        <span class="tag tco">Serialitas</span>
+        <span style="font-size:10px;color:var(--muted);">Engagement jangka panjang</span>
+      </div>
+    </div>
+
+    <!-- KONTEN SHORT-FORM -->
+    <div class="film-card">
+      <div class="film-head">
+        <div class="film-num" style="color:var(--psy);">03</div>
+        <div>
+          <div class="film-title">Konten Short-Form Emosional</div>
+          <div class="film-sub">TikTok · Reels · 15–60 detik · Emotional first, informational second</div>
+        </div>
+      </div>
+      <div class="film-body">
+        <div class="film-row">Hook 3 detik pertama: riset jenis hook apa yang paling efektif di Boyolali (pertanyaan, kejutan, humor, haru)</div>
+        <div class="film-row">Format "before-after 30 detik": transformasi visual yang bisa langsung dirasakan</div>
+        <div class="film-row">User-generated content: warga memfilmkan diri sendiri memilah sampah</div>
+        <div class="film-row">Riset trend lokal: sound, format, dan challenge yang sedang populer di TikTok Soloraya</div>
+        <div class="film-row">Bahasa emosi: rasa malu/bangga/lucu mana yang paling beresonansi di konten lokal Boyolali?</div>
+      </div>
+      <div class="film-foot">
+        <span class="tag tp">Psikologi Emosi</span>
+        <span style="font-size:10px;color:var(--muted);">Viral + Perubahan Perilaku</span>
+      </div>
+    </div>
+
+    <!-- KONTEN BUDAYA -->
+    <div class="film-card">
+      <div class="film-head">
+        <div class="film-num" style="color:var(--cult);">04</div>
+        <div>
+          <div class="film-title">Konten Berbasis Budaya Lokal</div>
+          <div class="film-sub">Wayang · Campursari · Ketoprak · Tradisi oral Jawa</div>
+        </div>
+      </div>
+      <div class="film-body">
+        <div class="film-row">Riset: apakah pagelaran tradisional masih ditonton dan dihargai sebagai medium komunikasi di desa-desa Boyolali?</div>
+        <div class="film-row">Konsultasi dalang dan seniman lokal: bagaimana pesan sampah bisa masuk secara organik?</div>
+        <div class="film-row">Campursari bertema lingkungan: sudah ada precedent nasional — riset apakah efektif di Boyolali</div>
+        <div class="film-row">Parodi budaya: humor dan satire lokal tentang perilaku buang sampah sembarangan</div>
+        <div class="film-row">Dokumentasi tradisi kebersihan: riset apa saja tradisi lokal yang berkaitan dengan kebersihan lingkungan</div>
+      </div>
+      <div class="film-foot">
+        <span class="tag tc">Kearifan Lokal</span>
+        <span style="font-size:10px;color:var(--muted);">Resonansi budaya mendalam</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTENT TYPE MATRIX -->
+  <div style="margin-top:28px;margin-bottom:14px;">
+    <div style="font-size:15px;font-weight:700;color:var(--ink);">Matriks Jenis Konten × Tujuan × Audiens</div>
+    <div style="font-size:12px;color:var(--mid);margin-top:3px;">Setiap format konten punya fungsi psikologis dan audiens yang berbeda</div>
+  </div>
+  <div class="ct-matrix">
+    <div class="ct-row-head">Jenis Konten</div>
+    <div class="ct-row-head">Fungsi Psikologis · Audiens · Riset yang Diperlukan</div>
+
+    <div class="ct-label" style="background:rgba(220,38,38,.04);">
+      <strong>🎬 Film Dokumenter</strong>
+      <span>Long-form · 20–45 mnt</span>
+      <span class="tag tf" style="margin-top:4px;width:fit-content;">Narrative Transport</span>
+    </div>
+    <div class="ct-content">
+      <div class="ct-item">
+        <div class="ct-item-icon">🧠</div>
+        <div class="ct-item-body">
+          <strong>Fungsi:</strong> Mengubah empati menjadi komitmen. Penonton yang terbawa cerita mengadopsi nilai tokoh secara tidak sadar.
+          <p>Riset: Siapa tokoh dengan arc narasi paling kuat? Konflik dramatis apa yang mewakili dilema nyata warga?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ct-label" style="background:rgba(180,83,9,.04);">
+      <strong>🏺 Konten Budaya</strong>
+      <span>Wayang · Campursari · Seni lokal</span>
+      <span class="tag tc" style="margin-top:4px;width:fit-content;">Identity-based</span>
+    </div>
+    <div class="ct-content">
+      <div class="ct-item">
+        <div class="ct-item-icon">🏺</div>
+        <div class="ct-item-body">
+          <strong>Fungsi:</strong> Mengikat pesan pada identitas budaya yang sudah ada. Pesan yang "milik kita" lebih diterima dari pesan yang datang dari luar.
+          <p>Riset: Budaya lokal mana yang masih hidup di desa pilot? Siapa seniman yang bisa diajak bermitra?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ct-label" style="background:rgba(15,118,110,.04);">
+      <strong>🕌 Konten Keagamaan</strong>
+      <span>Khutbah · Ceramah · Konten Islami</span>
+      <span class="tag tr" style="margin-top:4px;width:fit-content;">Moral Authority</span>
+    </div>
+    <div class="ct-content">
+      <div class="ct-item">
+        <div class="ct-item-icon">⚖️</div>
+        <div class="ct-item-body">
+          <strong>Fungsi:</strong> Memberikan legitimasi moral tertinggi — bukan hanya "baik untuk lingkungan" tapi "diperintahkan agama." Mengatasi resistensi dengan otoritas spiritual.
+          <p>Riset: Teks keagamaan mana yang paling relevan? Kiai/ustadz mana yang paling dipercaya di desa pilot?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ct-label" style="background:rgba(147,51,234,.04);">
+      <strong>🎵 Short-Form Viral</strong>
+      <span>TikTok · Reels · 15–60 detik</span>
+      <span class="tag tp" style="margin-top:4px;width:fit-content;">Emotional Hook</span>
+    </div>
+    <div class="ct-content">
+      <div class="ct-item">
+        <div class="ct-item-icon">⚡</div>
+        <div class="ct-item-body">
+          <strong>Fungsi:</strong> Mengaktifkan emosi (haru, lucu, terkejut, bangga) yang mendorong sharing dan pembentukan norma sosial baru. Bukan edukasi — tapi normalisasi perilaku baru.
+          <p>Riset: Emosi mana yang paling efektif untuk mendorong sharing di Boyolali? Humor lokal seperti apa yang diterima?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ct-label" style="background:rgba(79,70,229,.04);">
+      <strong>📊 Infografik &amp; Visual</strong>
+      <span>Instagram · Poster · WA</span>
+      <span class="tag ts" style="margin-top:4px;width:fit-content;">Social Proof</span>
+    </div>
+    <div class="ct-content">
+      <div class="ct-item">
+        <div class="ct-item-icon">📈</div>
+        <div class="ct-item-body">
+          <strong>Fungsi:</strong> Membangun social proof dan norma deskriptif. "Sudah 1.500 keluarga di Boyolali memilah sampah" lebih kuat dari "mari memilah sampah."
+          <p>Riset: Data visual apa yang paling menggerakkan respons emosional? Angka lokal mana yang paling relevan?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ct-label" style="background:rgba(3,105,161,.04);">
+      <strong>🎙 Podcast &amp; Audio</strong>
+      <span>Spotify · SoundCloud · WA Voice</span>
+      <span class="tag tco" style="margin-top:4px;width:fit-content;">Intimate Trust</span>
+    </div>
+    <div class="ct-content">
+      <div class="ct-item">
+        <div class="ct-item-icon">🎧</div>
+        <div class="ct-item-body">
+          <strong>Fungsi:</strong> Membangun hubungan intim dan kepercayaan melalui suara. Podcast didengar saat petani di sawah, ibu memasak — saat tidak ada layar.
+          <p>Riset: Apakah warga Boyolali mengonsumsi konten audio? Dalam bahasa apa? Format dialog atau monolog?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ct-label" style="background:rgba(220,38,38,.04);">
+      <strong>📖 Cerita Rakyat Digital</strong>
+      <span>Konten berbasis folklore lokal</span>
+      <span class="tag tf" style="margin-top:4px;width:fit-content;">Cultural Memory</span>
+    </div>
+    <div class="ct-content">
+      <div class="ct-item">
+        <div class="ct-item-icon">📚</div>
+        <div class="ct-item-body">
+          <strong>Fungsi:</strong> Menggunakan cerita yang sudah ada dalam memori kolektif sebagai kontainer pesan baru. Lebih mudah diterima daripada narasi asing.
+          <p>Riset: Legenda, tokoh, atau kisah lokal Boyolali mana yang bisa menjadi analogi untuk isu sampah?</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ BUDAYA LOKAL ══ -->
+<section id="budaya">
+  <div class="ey" style="color:var(--cult);"><span style="background:var(--cult);"></span>03 — Kearifan Lokal &amp; Budaya</div>
+  <h2 class="st">Budaya Jawa &amp; Boyolali:<br><em>sistem nilai yang sudah ada</em></h2>
+  <p class="sl">
+    Kearifan lokal bukan ornamen — ia adalah sistem komunikasi yang sudah bekerja
+    selama berabad-abad. Riset ini menggali mana yang masih hidup, mana yang bisa
+    diaktifkan ulang, dan mana yang sudah bergeser.
+  </p>
+
+  <div class="cult-grid">
+    <div class="cult-card">
+      <div class="cult-head" style="background:#78350F;">
+        <div class="cult-icon">🌿</div>
+        <div class="cult-title">Filosofi Kebersihan Jawa</div>
+        <div class="cult-sub">Resik · Tentrem · Rukun</div>
+      </div>
+      <div class="cult-body">
+        <div class="cult-row"><strong>"Resik"</strong> dalam budaya Jawa bukan sekadar fisik — ia menyangkut kebersihan batin, relasi sosial, dan keselarasan kosmologis. Sampah sembarangan = kekacauan sosial.</div>
+        <div class="cult-row"><strong>"Tentrem"</strong> (ketentraman) hanya bisa ada jika lingkungan bersih dan tertib. Isu sampah = isu ketentraman sosial, bukan hanya kebersihan.</div>
+        <div class="cult-row"><strong>"Rukun"</strong> sebagai nilai sosial: mengelola sampah bersama adalah bentuk kerukunan, bukan beban individu.</div>
+        <div class="cult-row">Riset: apakah nilai-nilai ini masih hidup secara aktif atau hanya sebagai retorika di desa pilot Boyolali?</div>
+      </div>
+      <div class="cult-foot">Pertanyaan riset: Bagaimana konsep "resik" dikaitkan dengan sampah dalam percakapan sehari-hari warga?</div>
+    </div>
+
+    <div class="cult-card">
+      <div class="cult-head" style="background:#92400E;">
+        <div class="cult-icon">🤝</div>
+        <div class="cult-title">Gotong Royong sebagai Sistem</div>
+        <div class="cult-sub">Infrastruktur sosial yang sudah ada</div>
+      </div>
+      <div class="cult-body">
+        <div class="cult-row">Gotong royong kebersihan (kerja bakti) sudah ada di hampir semua desa Boyolali — tapi seberapa aktif dan seberapa konsisten?</div>
+        <div class="cult-row">Riset: faktor apa yang membuat gotong royong kebersihan berhasil di beberapa RT dan gagal di RT lain?</div>
+        <div class="cult-row">Apakah ada momentum komunal (persiapan hari raya, hajatan) yang bisa dimanfaatkan untuk mobilisasi kebersihan?</div>
+        <div class="cult-row">Komunikasi gotong royong: siapa yang biasanya mengundang, lewat apa, dengan pesan seperti apa yang efektif?</div>
+      </div>
+      <div class="cult-foot">Temuan kunci: gotong royong adalah nudge sosial yang paling kuat di konteks Jawa pedesaan</div>
+    </div>
+
+    <div class="cult-card">
+      <div class="cult-head" style="background:#B45309;">
+        <div class="cult-icon">🎭</div>
+        <div class="cult-title">Seni Pertunjukan Lokal</div>
+        <div class="cult-sub">Wayang · Campursari · Ketoprak · Reog</div>
+      </div>
+      <div class="cult-body">
+        <div class="cult-row">Riset: apakah pagelaran wayang, ketoprak, atau campursari masih ditonton secara aktif di desa pilot? Frekuensi dan occasionnya?</div>
+        <div class="cult-row">Potensi sisipan pesan: dalang dan seniman sudah biasa menyisipkan isu sosial dalam narasi cerita — apakah isu sampah bisa masuk organik?</div>
+        <div class="cult-row">Campursari bertema lingkungan: precedent nasional sudah ada (lagu "Sampah" viral) — riset apakah format ini diterima di Boyolali.</div>
+        <div class="cult-row">Festival budaya lokal: ada acara adat apa di kalender Boyolali yang bisa menjadi venue komunikasi sampah?</div>
+      </div>
+      <div class="cult-foot">Kunci: seni tradisi adalah medium yang tidak terasa sebagai "program pemerintah"</div>
+    </div>
+
+    <div class="cult-card">
+      <div class="cult-head" style="background:#D97706;">
+        <div class="cult-icon">🏔</div>
+        <div class="cult-title">Identitas Boyolali</div>
+        <div class="cult-sub">"Tersenyum" · Merapi · Susu · Pertanian</div>
+      </div>
+      <div class="cult-body">
+        <div class="cult-row">Boyolali "Tersenyum" (Tertib, Elok, Rapi, Sehat, Nyaman) adalah identity anchor yang kuat — lingkungan bersih = bagian dari identitas daerah.</div>
+        <div class="cult-row">Identitas sebagai peternak sapi &amp; petani: bagaimana isu sampah organik dikaitkan dengan produktivitas pertanian dan kesehatan ternak?</div>
+        <div class="cult-row">Rivalitas halus antar kecamatan/desa sebagai motivator: "Kecamatan X sudah bersih, Kecamatan Y kapan?"</div>
+        <div class="cult-row">Riset: seberapa kuat rasa kebanggaan identitas daerah sebagai motivator tindakan lingkungan?</div>
+      </div>
+      <div class="cult-foot">Strategi: jadikan lingkungan bersih bagian dari narasi kebanggaan Boyolali, bukan kewajiban</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ AGAMA ══ -->
+<section class="alt" id="agama">
+  <div class="ey" style="color:var(--reli);"><span style="background:var(--reli);"></span>04 — Pendekatan Keagamaan</div>
+  <h2 class="st">Islam &amp; kebersihan lingkungan:<br><em>fondasi spiritual untuk tindakan ekologis</em></h2>
+  <p class="sl">
+    Di Boyolali yang mayoritas Muslim, agama bukan variabel yang bisa diabaikan — ia adalah
+    sistem nilai paling dalam yang membentuk persepsi, keputusan, dan tindakan warga setiap hari.
+    Riset ini memetakan bagaimana pesan agama dan ekologi bisa bekerja bersama.
+  </p>
+
+  <div class="reli-grid">
+    <div class="rc">
+      <div class="rc-icon">📖</div>
+      <div class="rc-title">Teks Keagamaan &amp; Ekologi</div>
+      <div class="rc-quote">"An-Nadhafatu minal iman" — Kebersihan adalah sebagian dari iman. (HR. Muslim)</div>
+      <div class="rc-list">
+        <div class="rc-item">Riset: teks Al-Qur'an dan Hadits mana yang paling relevan untuk isu pengelolaan sampah dan dikenal luas di kalangan warga Boyolali?</div>
+        <div class="rc-item">Konsep "khalifah" (penjaga bumi) sebagai framing tanggungjawab ekologis yang sudah ada dalam teologi.</div>
+        <div class="rc-item">Fatwa MUI tentang lingkungan hidup — seberapa diketahui dan diikuti di Boyolali?</div>
+        <div class="rc-item">Konsep "israf" (pemborosan/berlebihan): buang sampah sembarangan = israf sumber daya bumi.</div>
+      </div>
+    </div>
+
+    <div class="rc">
+      <div class="rc-icon">🕌</div>
+      <div class="rc-title">Masjid sebagai Media Massa</div>
+      <div class="rc-quote">"Masjid adalah institusi dengan penetrasi terluas dan kepercayaan tertinggi di komunitas Muslim Indonesia."</div>
+      <div class="rc-list">
+        <div class="rc-item">Khutbah Jumat: 52 kesempatan per tahun untuk menyampaikan pesan ke seluruh jamaah laki-laki — bagaimana konten sampah bisa masuk secara natural?</div>
+        <div class="rc-item">Pengajian ibu-ibu: channel komunikasi paling intens untuk perempuan — agen perubahan di tingkat rumah tangga.</div>
+        <div class="rc-item">Riset: berapa masjid aktif di 3 kecamatan pilot? Siapa imam/khatib yang paling didengar?</div>
+        <div class="rc-item">Modul khutbah dan ceramah bertema lingkungan: sudah ada dari PBNU/Muhammadiyah — riset apakah sudah digunakan di Boyolali.</div>
+      </div>
+    </div>
+
+    <div class="rc">
+      <div class="rc-icon">📿</div>
+      <div class="rc-title">Pesantren &amp; Madrasah</div>
+      <div class="rc-quote">"Santri sebagai agen perubahan yang tinggal dan berakar di komunitas lokal."</div>
+      <div class="rc-list">
+        <div class="rc-item">Riset: berapa pesantren dan madrasah di wilayah pilot? Apakah ada yang sudah punya program lingkungan (eco-pesantren)?</div>
+        <div class="rc-item">Santri sebagai digital influencer organik: mereka tinggal di komunitas, dipercaya, dan melek digital.</div>
+        <div class="rc-item">Integrasi kurikulum: isu sampah dan lingkungan masuk dalam pelajaran fiqh lingkungan, IPS, atau muatan lokal?</div>
+        <div class="rc-item">Gerakan eco-santri: potensi mobilisasi santri untuk aksi kebersihan berbasis nilai agama.</div>
+      </div>
+    </div>
+
+    <div class="rc">
+      <div class="rc-icon">🌙</div>
+      <div class="rc-title">Momen Keagamaan sebagai Momentum</div>
+      <div class="rc-quote">"Ramadan, Idul Fitri, dan Idul Adha menghasilkan volume sampah tertinggi — dan motivasi komunal tertinggi."</div>
+      <div class="rc-list">
+        <div class="rc-item">Ramadan: bulan peningkatan kesadaran spiritual — pesan kebersihan sebagai bentuk ibadah sosial paling tepat disampaikan di sini.</div>
+        <div class="rc-item">Idul Adha: volume sampah kurban sangat tinggi — kampanye pengelolaan limbah kurban sebagai amal dan tanggung jawab.</div>
+        <div class="rc-item">Muharram/Tahun Baru Islam: momentum "resolusi" yang bisa dimanfaatkan untuk komitmen perubahan perilaku.</div>
+        <div class="rc-item">Riset: apakah ada tradisi "bersih-bersih" terkait momen keagamaan di desa pilot yang sudah berjalan?</div>
+      </div>
+    </div>
+
+    <div class="rc">
+      <div class="rc-icon">👐</div>
+      <div class="rc-title">NU &amp; Muhammadiyah sebagai Mitra</div>
+      <div class="rc-quote">"Dua organisasi dengan jaringan terluas dan paling dipercaya di masyarakat Islam Indonesia."</div>
+      <div class="rc-list">
+        <div class="rc-item">LP Ma'arif NU dan Muhammadiyah sudah punya program lingkungan hidup — riset apakah sudah aktif di Boyolali.</div>
+        <div class="rc-item">Riset: ranting NU dan cabang Muhammadiyah mana di kecamatan pilot yang paling aktif dan berpengaruh?</div>
+        <div class="rc-item">Potensi kerjasama: modul edukasi sampah masuk dalam program pengajian dan kegiatan rutin ormas.</div>
+        <div class="rc-item">Tokoh sentral: siapa kiai atau ustadz lokal yang paling berpengaruh di desa pilot dan terbuka pada isu lingkungan?</div>
+      </div>
+    </div>
+
+    <div class="rc">
+      <div class="rc-icon">⚡</div>
+      <div class="rc-title">Risiko &amp; Peringatan</div>
+      <div class="rc-quote">"Agamisasi isu lingkungan bisa menjadi pedang bermata dua jika tidak dilakukan dengan ketulusan dan kepakaran."</div>
+      <div class="rc-list">
+        <div class="rc-item">Riset: apakah ada resistensi dari komunitas keagamaan terhadap "politisasi agama" untuk program pemerintah di Boyolali?</div>
+        <div class="rc-item">Autentisitas vs instrumentalisasi: komunikasi keagamaan harus dipimpin tokoh agama yang genuinely peduli, bukan "dipakai" pemerintah.</div>
+        <div class="rc-item">Perbedaan tafsir: ada kelompok yang menolak eco-theology — riset peta resistensi ini sebelum kampanye.</div>
+        <div class="rc-item">Prinsip: pemerintah memfasilitasi, tokoh agama yang berbicara — bukan sebaliknya.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PSIKOLOGI ══ -->
+<section id="psikologi">
+  <div class="ey" style="color:var(--psy);"><span style="background:var(--psy);"></span>05 — Psikologi Perubahan Perilaku</div>
+  <h2 class="st">Mengapa orang tidak berubah<br><em>meski tahu seharusnya berubah?</em></h2>
+  <p class="sl">
+    Gap antara pengetahuan dan perilaku adalah masalah utama program lingkungan di seluruh dunia.
+    Psikologi sosial menyediakan jawaban — dan riset ini memetakan
+    mekanisme psikologis mana yang paling relevan di konteks Boyolali.
+  </p>
+
+  <div class="psy-grid">
+    <div class="psy-card">
+      <div class="psy-head" style="background:rgba(147,51,234,.05);border-bottom:2px solid var(--psy);">
+        <div class="psy-theory">Theory of Planned Behavior (Ajzen, 1991)</div>
+        <div class="psy-title">Niat, Sikap, dan Norma Sosial</div>
+        <div class="psy-desc">Perilaku dipengaruhi tiga hal: <strong>sikap</strong> (apakah memilah sampah itu baik?), <strong>norma subjektif</strong> (apakah orang-orang penting saya melakukannya?), dan <strong>kontrol perilaku yang dipersepsikan</strong> (apakah saya bisa melakukannya?). Mengubah salah satunya tidak cukup.</div>
+      </div>
+      <div class="psy-body">
+        <div class="psy-app"><div class="psy-app-icon">🔍</div><div class="psy-app-text"><strong>Riset:</strong> Di komponen mana warga Boyolali paling lemah — sikap, norma, atau kontrol? Itu yang harus jadi fokus komunikasi.</div></div>
+        <div class="psy-app"><div class="psy-app-icon">📣</div><div class="psy-app-text"><strong>Implikasi konten:</strong> Norma sosial paling mudah diubah lewat konten yang menunjukkan "tetangga Anda sudah melakukannya."</div></div>
+        <div class="psy-app"><div class="psy-app-icon">🛠</div><div class="psy-app-text"><strong>Implikasi program:</strong> Jika hambatannya "kontrol" (tidak ada tempat sampah terpisah), komunikasi saja tidak cukup — harus ada intervensi infrastruktur.</div></div>
+      </div>
+      <div class="psy-foot">Metode riset: survei KAP + analisis regresi tiga komponen TPB</div>
+    </div>
+
+    <div class="psy-card">
+      <div class="psy-head" style="background:rgba(79,70,229,.05);border-bottom:2px solid var(--soc);">
+        <div class="psy-theory">Nudge Theory (Thaler &amp; Sunstein, 2008)</div>
+        <div class="psy-title">Arsitektur Pilihan &amp; Default Behavior</div>
+        <div class="psy-desc">Manusia tidak rasional — mereka mengambil jalan paling mudah. <strong>Nudge</strong> merancang lingkungan sehingga "jalan mudah" adalah pilihan yang benar. Menaruh tempat sampah organik di depan dapur lebih efektif dari 100 poster.</div>
+      </div>
+      <div class="psy-body">
+        <div class="psy-app"><div class="psy-app-icon">🔍</div><div class="psy-app-text"><strong>Riset:</strong> Apa "default behavior" warga Boyolali terkait sampah saat ini? Di mana titik-titik keputusan kritis dalam rantai pengelolaan sampah?</div></div>
+        <div class="psy-app"><div class="psy-app-icon">🏠</div><div class="psy-app-text"><strong>Implikasi:</strong> Desain titik pembuangan sampah, label visual yang jelas, posisi tempat sampah — semua adalah komunikasi nudge yang diriset.</div></div>
+        <div class="psy-app"><div class="psy-app-icon">📱</div><div class="psy-app-text"><strong>Digital nudge:</strong> Notifikasi WA pengingat hari pengambilan sampah. Defaultkan opsi "minta info pilah sampah" di aplikasi desa.</div></div>
+      </div>
+      <div class="psy-foot">Metode riset: observasi perilaku + eksperimen lapangan kecil</div>
+    </div>
+
+    <div class="psy-card">
+      <div class="psy-head" style="background:rgba(220,38,38,.05);border-bottom:2px solid var(--film);">
+        <div class="psy-theory">Social Norm Theory (Cialdini, 1990)</div>
+        <div class="psy-title">Norma Deskriptif vs Norma Injunctif</div>
+        <div class="psy-desc"><strong>Norma deskriptif</strong> (apa yang kebanyakan orang lakukan) lebih kuat dari <strong>norma injunctif</strong> (apa yang seharusnya dilakukan). "80% warga RT ini sudah memilah sampah" lebih efektif dari "Anda harus memilah sampah."</div>
+      </div>
+      <div class="psy-body">
+        <div class="psy-app"><div class="psy-app-icon">🔍</div><div class="psy-app-text"><strong>Riset:</strong> Berapa persentase warga yang sudah melakukan praktik baik? Data ini adalah senjata komunikasi terkuat.</div></div>
+        <div class="psy-app"><div class="psy-app-icon">📊</div><div class="psy-app-text"><strong>Konten:</strong> Infografik "Sudah X keluarga di [nama RT/desa] memilah sampah" — dengan nama tempat spesifik yang dikenali audiens.</div></div>
+        <div class="psy-app"><div class="psy-app-icon">⚠️</div><div class="psy-app-text"><strong>Peringatan:</strong> Jangan pernah mempublikasikan bahwa mayoritas orang TIDAK memilah sampah — itu membenarkan perilaku negatif.</div></div>
+      </div>
+      <div class="psy-foot">Metode riset: baseline survey perilaku aktual per RT/RW</div>
+    </div>
+
+    <div class="psy-card">
+      <div class="psy-head" style="background:rgba(180,83,9,.05);border-bottom:2px solid var(--cult);">
+        <div class="psy-theory">Loss Aversion &amp; Framing Effect (Kahneman)</div>
+        <div class="psy-title">Cara Membingkai Pesan yang Menggerakkan</div>
+        <div class="psy-desc">Manusia lebih termotivasi menghindari kehilangan daripada meraih keuntungan. <strong>"Boyolali kehilangan Rp X miliar dari sampah yang tidak didaur ulang"</strong> lebih kuat dari <strong>"Boyolali bisa mendapatkan Rp X miliar."</strong></div>
+      </div>
+      <div class="psy-body">
+        <div class="psy-app"><div class="psy-app-icon">🔍</div><div class="psy-app-text"><strong>Riset:</strong> Framing apa yang paling beresonansi di Boyolali — kehilangan ekonomi, kehilangan kesehatan, kehilangan keindahan, atau kehilangan warisan anak cucu?</div></div>
+        <div class="psy-app"><div class="psy-app-icon">💰</div><div class="psy-app-text"><strong>Framing ekonomi:</strong> "Setiap hari Anda tidak memilah, sekian rupiah nilai sampah hilang ke TPA." Angka lokal, bukan nasional.</div></div>
+        <div class="psy-app"><div class="psy-app-icon">👶</div><div class="psy-app-text"><strong>Framing intergenerasional:</strong> "Sungai yang anak Anda akan minum." — Khususnya kuat untuk orang tua.</div></div>
+      </div>
+      <div class="psy-foot">Metode riset: A/B testing pesan dengan framing berbeda di grup WA terpilih</div>
+    </div>
+
+    <div class="psy-card">
+      <div class="psy-head" style="background:rgba(15,118,110,.05);border-bottom:2px solid var(--reli);">
+        <div class="psy-theory">Narrative Transportation Theory (Green &amp; Brock)</div>
+        <div class="psy-title">Cerita Mengubah Keyakinan</div>
+        <div class="psy-desc">Saat seseorang "terbawa" ke dalam sebuah cerita, kemampuan kritisnya menurun dan ia lebih mudah mengadopsi nilai tokoh. Itulah mengapa film lebih mengubah perilaku daripada brosur informatif.</div>
+      </div>
+      <div class="psy-body">
+        <div class="psy-app"><div class="psy-app-icon">🎬</div><div class="psy-app-text"><strong>Implikasi film:</strong> Karakter harus relatable — bukan pahlawan sempurna, tapi orang biasa dengan konflik nyata yang bisa diidentifikasi audiens.</div></div>
+        <div class="psy-app"><div class="psy-app-icon">🔍</div><div class="psy-app-text"><strong>Riset:</strong> Karakter siapa yang paling mudah diidentifikasi warga Boyolali? Ibu RT? Petani muda? Siswa SMP? Pemulung?</div></div>
+        <div class="psy-app"><div class="psy-app-icon">🌊</div><div class="psy-app-text"><strong>Kunci:</strong> Cerita harus membiarkan penonton menarik kesimpulan sendiri — bukan dipaksa dengan pesan eksplisit di akhir film.</div></div>
+      </div>
+      <div class="psy-foot">Metode riset: FGD respons emosional terhadap stimulus konten prototipe</div>
+    </div>
+
+    <div class="psy-card">
+      <div class="psy-head" style="background:rgba(79,70,229,.05);border-bottom:2px solid var(--soc);">
+        <div class="psy-theory">Identity-Based Motivation (Oyserman)</div>
+        <div class="psy-title">Perilaku sebagai Ekspresi Identitas</div>
+        <div class="psy-desc">Orang bertindak sesuai dengan siapa mereka — atau siapa mereka ingin menjadi. Mengubah perilaku paling efektif jika dikaitkan dengan identitas yang diinginkan: <em>"Orang Boyolali yang baik memilah sampah."</em></div>
+      </div>
+      <div class="psy-body">
+        <div class="psy-app"><div class="psy-app-icon">🔍</div><div class="psy-app-text"><strong>Riset:</strong> Identitas apa yang paling kuat dan diinginkan oleh warga Boyolali — sebagai warga kota, petani modern, Muslim yang taat, orang Jawa yang santun?</div></div>
+        <div class="psy-app"><div class="psy-app-icon">🏷</div><div class="psy-app-text"><strong>Strategi:</strong> Jadikan "memilah sampah" sebagai penanda identitas positif. Label "RT Percontohan Boyolali Tersenyum" lebih kuat dari reward uang.</div></div>
+        <div class="psy-app"><div class="psy-app-icon">🎯</div><div class="psy-app-text"><strong>Konten:</strong> Kampanye "Saya Orang Boyolali, Saya Pilah Sampah" — mengklaim identitas, bukan sekadar mengajak berperilaku.</div></div>
+      </div>
+      <div class="psy-foot">Metode riset: FGD identitas + wawancara mendalam per segmen</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SOCIAL APPROACH ══ -->
+<section class="alt" id="sosial">
+  <div class="ey" style="color:var(--soc);"><span style="background:var(--soc);"></span>06 — Pendekatan Sosial</div>
+  <h2 class="st">Dinamika sosial yang<br><em>menggerakkan atau menghambat</em></h2>
+  <p class="sl">
+    Perubahan perilaku tidak terjadi di ruang hampa — ia terjadi di dalam jaringan sosial
+    yang penuh tekanan, harapan, dan norma yang tidak tertulis.
+    Riset ini memetakan struktur sosial yang perlu dipahami sebelum program dirancang.
+  </p>
+
+  <div class="soc-grid">
+    <div class="sc">
+      <div class="sc-icon">👥</div>
+      <div class="sc-title">Peer Influence &amp; Reference Group</div>
+      <div class="sc-list">
+        <div class="sc-item">Siapa yang menjadi reference group bagi berbagai segmen — orang yang perilakunya ditiru?</div>
+        <div class="sc-item">Tetangga yang dihormati jauh lebih berpengaruh daripada pejabat desa dalam mengubah kebiasaan sehari-hari.</div>
+        <div class="sc-item">Riset: siapa "warga model" di setiap RT yang bisa menjadi role model organik untuk perilaku pilah sampah?</div>
+        <div class="sc-item">Strategi: aktifkan peer-to-peer influence, bukan top-down instruction.</div>
+      </div>
+    </div>
+
+    <div class="sc sr">
+      <div class="sc-icon">🏆</div>
+      <div class="sc-title">Gamifikasi &amp; Kompetisi Sosial</div>
+      <div class="sc-list">
+        <div class="sc-item">Kompetisi "RT Terbersih" atau "Desa Percontohan" mengaktifkan motivasi sosial yang jauh lebih kuat dari reward individu.</div>
+        <div class="sc-item">Papan skor publik: berapa kg sampah terpilah per RT — transparansi data mengaktifkan rasa malu &amp; kebanggaan sosial.</div>
+        <div class="sc-item">Riset: apakah kompetisi sosial semacam ini sudah pernah berhasil di Boyolali untuk isu lain?</div>
+        <div class="sc-item">Seasonal momentum: lomba kebersihan menjelang 17 Agustus atau hari jadi Boyolali.</div>
+      </div>
+    </div>
+
+    <div class="sc sp">
+      <div class="sc-icon">👩</div>
+      <div class="sc-title">Perempuan sebagai Agen Perubahan</div>
+      <div class="sc-list">
+        <div class="sc-item">Ibu rumah tangga adalah pengambil keputusan pengelolaan sampah di 90% rumah tangga Indonesia.</div>
+        <div class="sc-item">PKK sebagai jaringan komunikasi horizontal yang sudah terstruktur — perlu diaktifkan, bukan dibuat dari nol.</div>
+        <div class="sc-item">Riset: seberapa aktif PKK di desa pilot? Isu apa yang paling sering dibahas? Bagaimana isu sampah bisa masuk?</div>
+        <div class="sc-item">Empower, bukan instruksikan: perempuan yang merasa diberdayakan menjadi multiplier yang jauh lebih efektif.</div>
+      </div>
+    </div>
+
+    <div class="sc sc2">
+      <div class="sc-icon">👶</div>
+      <div class="sc-title">Anak &amp; Remaja sebagai Leverage</div>
+      <div class="sc-list">
+        <div class="sc-item">Penelitian membuktikan: anak yang diedukasi di sekolah membawa perubahan perilaku ke rumah tangganya.</div>
+        <div class="sc-item">Program sekolah: kurikulum pilah sampah yang diterapkan konsisten lebih efektif daripada kampanye orang dewasa.</div>
+        <div class="sc-item">Remaja digital: generasi yang bisa menjadi kreator konten lokal sekaligus agen perubahan di komunitas.</div>
+        <div class="sc-item">Riset: seberapa kuat pengaruh anak terhadap perilaku orang tua di konteks Boyolali?</div>
+      </div>
+    </div>
+
+    <div class="sc sf">
+      <div class="sc-icon">😳</div>
+      <div class="sc-title">Rasa Malu &amp; Bangga Sosial</div>
+      <div class="sc-list">
+        <div class="sc-item">Dalam budaya Jawa, "isin" (rasa malu) adalah motivator sosial yang sangat kuat — lebih dari hukuman.</div>
+        <div class="sc-item">Strategi: membuat membuang sampah sembarangan menjadi tindakan yang "memalukan" secara sosial, bukan hanya salah secara hukum.</div>
+        <div class="sc-item">Riset: apakah sudah ada norma sosial negatif terhadap pembuang sampah liar di desa pilot? Seberapa kuat?</div>
+        <div class="sc-item">Keseimbangan: rasa malu efektif tapi bisa kontraproduktif jika terasa menghukum — harus diimbangi dengan "bangga" yang jelas.</div>
+      </div>
+    </div>
+
+    <div class="sc">
+      <div class="sc-icon">🌐</div>
+      <div class="sc-title">Kolektif vs Individual Framing</div>
+      <div class="sc-list">
+        <div class="sc-item">Budaya Jawa lebih responsif terhadap "kita" daripada "saya" — framing kolektif lebih efektif dari framing individualis.</div>
+        <div class="sc-item">"Lingkungan desa kita bersih" lebih menggerakkan daripada "Anda harus menjaga kebersihan lingkungan."</div>
+        <div class="sc-item">Gotong royong sebagai konsep komunikasi: mengelola sampah adalah bentuk bakti pada komunitas.</div>
+        <div class="sc-item">Riset: apakah framing kolektif vs individual berbeda efektivitasnya antar generasi di Boyolali?</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ MATRIKS INTEGRASI ══ -->
+<section id="matrix">
+  <div class="ey" style="color:var(--ink);"><span style="background:var(--ink);"></span>07 — Matriks Integrasi</div>
+  <h2 class="st">Pendekatan × Segmen × Pesan:<br><em>siapa didekati bagaimana?</em></h2>
+  <p class="sl">
+    Peta integrasi ini menjawab pertanyaan operasional: untuk setiap segmen audiens,
+    pendekatan mana yang paling efektif, lewat medium apa, dengan pesan seperti apa?
+    Ini adalah peta kerja Departemen Komunikasi setelah riset selesai.
+  </p>
+
+  <div class="matrix-wrap">
+    <table class="mx">
+      <thead>
+        <tr>
+          <th style="width:160px;">Segmen Audiens</th>
+          <th style="width:200px;">Pendekatan Utama</th>
+          <th>Medium &amp; Format</th>
+          <th>Pesan Inti</th>
+          <th style="width:100px;">Teori Dasar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="grp"><td colspan="5">▸ Segmen Inti (Prioritas Tinggi)</td></tr>
+        <tr>
+          <td class="ap">Ibu Rumah Tangga</td>
+          <td><span class="tag ts" style="margin-bottom:4px;display:block;">Norma Sosial</span><span class="tag tr">Agama</span></td>
+          <td class="md">PKK pengajian · WA Group · Short video · Ceramah ibu-ibu</td>
+          <td class="msg">"Rumah yang bersih adalah rumah yang berkah. Ibu yang memilah sampah adalah ibu yang mengajari kebaikan."</td>
+          <td><span class="tag ts">TPB + Agama</span></td>
+        </tr>
+        <tr>
+          <td class="ap">Pemuda Desa (15–30)</td>
+          <td><span class="tag tf" style="margin-bottom:4px;display:block;">Film &amp; Konten</span><span class="tag tp">Identitas</span></td>
+          <td class="md">TikTok · Reels · YouTube · Challenge digital · Karang Taruna</td>
+          <td class="msg">"Generasi Boyolali yang keren tidak buang sampah sembarangan. Jadilah kreator perubahan, bukan penonton masalah."</td>
+          <td><span class="tag tp">Identity-based</span></td>
+        </tr>
+        <tr>
+          <td class="ap">Kepala Keluarga (Bapak)</td>
+          <td><span class="tag tc" style="margin-bottom:4px;display:block;">Ekonomi &amp; Status</span><span class="tag tr">Agama</span></td>
+          <td class="md">Khutbah Jumat · WA Group RT · Rapat RT · Media lokal</td>
+          <td class="msg">"Laki-laki yang bertanggung jawab menjaga lingkungan keluarganya. Sampah yang dikelola = berkah ekonomi untuk keluarga."</td>
+          <td><span class="tag ts">Loss Aversion</span></td>
+        </tr>
+
+        <tr class="grp"><td colspan="5">▸ Segmen Strategis (Multiplier)</td></tr>
+        <tr>
+          <td class="ap">Tokoh Agama</td>
+          <td><span class="tag tr" style="margin-bottom:4px;display:block;">Teologi Ekologi</span></td>
+          <td class="md">Workshop kiai · Modul khutbah · FGD pesantren · WhatsApp ulama</td>
+          <td class="msg">"Menjaga kebersihan bumi adalah kewajiban sebagai khalifah. Fatwa lingkungan hidup adalah waktu yang tepat."</td>
+          <td><span class="tag tr">Moral Authority</span></td>
+        </tr>
+        <tr>
+          <td class="ap">Kepala Desa &amp; RT/RW</td>
+          <td><span class="tag ts" style="margin-bottom:4px;display:block;">Sosial Proof</span><span class="tag tc">Identitas Daerah</span></td>
+          <td class="md">Coaching khusus · Dashboard data desa · Studi banding · Media pemerintah</td>
+          <td class="msg">"Desa Anda bisa menjadi percontohan provinsi. Data menunjukkan program ini berhasil mengangkat prestise desa."</td>
+          <td><span class="tag tp">Identity + Status</span></td>
+        </tr>
+        <tr>
+          <td class="ap">Guru &amp; Tenaga Didik</td>
+          <td><span class="tag tc" style="margin-bottom:4px;display:block;">Edukasi</span><span class="tag ts">Peer Influence Anak</span></td>
+          <td class="md">Modul kurikulum · Buku bacaan · Workshop guru · Kompetisi sekolah</td>
+          <td class="msg">"Guru yang mengajarkan pilah sampah mengubah satu generasi sekaligus. Anak yang paham membawa perubahan ke rumah."</td>
+          <td><span class="tag ts">Leverage anak</span></td>
+        </tr>
+
+        <tr class="grp"><td colspan="5">▸ Segmen Kritis (Paling Sulit Dijangkau)</td></tr>
+        <tr>
+          <td class="ap">Petani &amp; Warga Desa Terpencil</td>
+          <td><span class="tag tc" style="margin-bottom:4px;display:block;">Kearifan Lokal</span><span class="tag tr">Agama</span></td>
+          <td class="md">Pertemuan desa · Radio lokal · Pengajian · Seni tradisi · Door-to-door</td>
+          <td class="msg">"Tanah yang kita jaga bersih adalah tanah yang memberi kita makan. Nenek moyang kita tahu cara menjaga bumi."</td>
+          <td><span class="tag tc">Gotong Royong</span></td>
+        </tr>
+        <tr>
+          <td class="ap">Pemulung &amp; Pengepul</td>
+          <td><span class="tag tc" style="margin-bottom:4px;display:block;">Dignity &amp; Ekonomi</span></td>
+          <td class="md">Film dokumenter · Pertemuan komunitas · WA Group pemulung · Pelatihan</td>
+          <td class="msg">"Anda adalah pahlawan ekonomi sirkular yang sesungguhnya. Program ini memastikan pekerjaan Anda dihargai dan dilindungi."</td>
+          <td><span class="tag tp">Identity Reframe</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ══ OUTPUT ══ -->
+<section class="alt" id="output">
+  <div class="ey" style="color:var(--film);"><span style="background:var(--film);"></span>08 — Output Riset</div>
+  <h2 class="st">12 deliverable yang menjadi<br><em>fondasi program narasi &amp; budaya</em></h2>
+  <p class="sl">
+    Semua output riset ini dihasilkan <em>sebelum</em> satu detik film diproduksi
+    atau satu postingan dibuat. Mereka adalah panduan dan legitimasi ilmiah
+    untuk seluruh kerja kreatif dan komunikasi yang menyusul.
+  </p>
+
+  <div class="og">
+    <div class="oc" style="border-top:3px solid var(--film);">
+      <div class="oc-n" style="color:var(--film);">01</div>
+      <div class="oc-title">Narrative Landscape Report</div>
+      <div class="oc-desc">Peta narasi dan cerita yang sudah ada tentang sampah di Boyolali — siapa yang sudah bercerita, apa yang diceritakan, apa yang belum pernah diceritakan tapi justru paling kuat.</div>
+    </div>
+    <div class="oc" style="border-top:3px solid var(--cont);">
+      <div class="oc-n" style="color:var(--cont);">02</div>
+      <div class="oc-title">Content Strategy Blueprint</div>
+      <div class="oc-desc">Panduan produksi konten: format per segmen, jenis narasi, emotional hook per platform, tone of voice, dan rekomendasi format yang harus diriset lebih lanjut sebelum diproduksi massal.</div>
+    </div>
+    <div class="oc" style="border-top:3px solid var(--cult);">
+      <div class="oc-n" style="color:var(--cult);">03</div>
+      <div class="oc-title">Peta Kearifan Lokal Boyolali</div>
+      <div class="oc-desc">Inventarisasi nilai-nilai lokal, tradisi, seni pertunjukan, dan kearifan Jawa yang masih hidup dan relevan untuk dijadikan kendaraan pesan lingkungan di desa pilot.</div>
+    </div>
+    <div class="oc" style="border-top:3px solid var(--reli);">
+      <div class="oc-n" style="color:var(--reli);">04</div>
+      <div class="oc-title">Religious Communication Guide</div>
+      <div class="oc-desc">Panduan komunikasi berbasis agama: teks keagamaan relevan, rekomendasi mitra tokoh agama, modul khutbah/ceramah, dan kalender momen keagamaan sebagai momentum komunikasi.</div>
+    </div>
+    <div class="oc" style="border-top:3px solid var(--psy);">
+      <div class="oc-n" style="color:var(--psy);">05</div>
+      <div class="oc-title">Behavioral Insight Report</div>
+      <div class="oc-desc">Pemetaan mekanisme psikologis yang paling relevan di Boyolali: di mana warga paling terhambat (attitude/norma/kontrol), framing apa yang paling efektif, dan rekomendasi nudge.</div>
+    </div>
+    <div class="oc" style="border-top:3px solid var(--soc);">
+      <div class="oc-n" style="color:var(--soc);">06</div>
+      <div class="oc-title">Social Dynamics Map</div>
+      <div class="oc-desc">Peta dinamika sosial: siapa reference group per segmen, di mana tekanan norma sosial paling kuat, siapa "warga model" organik yang bisa diaktifkan, dan jaringan pengaruh horizontal.</div>
+    </div>
+    <div class="oc" style="border-top:3px solid var(--film);">
+      <div class="oc-n" style="color:var(--film);">07</div>
+      <div class="oc-title">Film &amp; Story Brief</div>
+      <div class="oc-desc">Dokumen pra-produksi: siapa tokoh dokumenter yang direkomendasikan, arc narasi per film, lokasi visual terkuat, konflik dramatis yang autentik, dan pertanyaan riset lanjutan sebelum syuting.</div>
+    </div>
+    <div class="oc" style="border-top:3px solid var(--cont);">
+      <div class="oc-n" style="color:var(--cont);">08</div>
+      <div class="oc-title">Audience Persona Cards</div>
+      <div class="oc-desc">6–8 persona audiens yang kaya: bukan hanya demografi, tapi nilai, ketakutan, aspirasi, reference group, platform yang digunakan, dan pesan yang paling beresonansi untuk masing-masing.</div>
+    </div>
+    <div class="oc" style="border-top:3px solid var(--psy);">
+      <div class="oc-n" style="color:var(--psy);">09</div>
+      <div class="oc-title">Message Testing Report</div>
+      <div class="oc-desc">Hasil uji coba pesan: framing mana yang paling efektif menggerakkan niat berperilaku, emosi mana yang paling kuat, dan konten prototipe mana yang paling beresonansi per segmen.</div>
+    </div>
+    <div class="oc" style="border-top:3px solid var(--reli);">
+      <div class="oc-n" style="color:var(--reli);">10</div>
+      <div class="oc-title">Influencer &amp; Champion Roster</div>
+      <div class="oc-desc">Daftar lengkap: tokoh agama, seniman lokal, digital influencer, "warga model" organik, dan komunitas yang bisa menjadi mitra autentik — bukan endorser bayaran yang tidak dipercaya warga.</div>
+    </div>
+    <div class="oc" style="border-top:3px solid var(--cult);">
+      <div class="oc-n" style="color:var(--cult);">11</div>
+      <div class="oc-title">Cultural Event Calendar</div>
+      <div class="oc-desc">Kalender momen strategis: pagelaran seni, momen keagamaan, hari nasional, hari jadi desa — kapan komunikasi paling mudah diterima dan paling berdampak di setiap segmen.</div>
+    </div>
+    <div class="oc" style="border-top:3px solid var(--soc);">
+      <div class="oc-n" style="color:var(--soc);">12</div>
+      <div class="oc-title">Integrated Communication Playbook</div>
+      <div class="oc-desc">Buku panduan operasional final: integrasi semua pendekatan (film, budaya, agama, psikologi, sosial) dalam satu strategi terpadu, dengan rekomendasi prioritas dan urutan implementasi.</div>
+    </div>
+  </div>
+
+  <!-- closing -->
+  <div style="margin-top:28px;background:var(--warm);border-radius:10px;padding:36px 44px;display:grid;grid-template-columns:2fr 1px 1fr;gap:36px;align-items:center;">
+    <div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.2em;color:var(--film);margin-bottom:14px;text-transform:uppercase;">Prinsip Utama Riset Ini</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:24px;color:#fff;line-height:1.3;margin-bottom:14px;">
+        Tidak ada satu pendekatan yang cukup.<br>
+        <em style="color:rgba(255,255,255,.3);">Tapi bersama, mereka tidak tertahankan.</em>
+      </div>
+      <div style="font-size:12px;color:rgba(255,255,255,.4);line-height:1.75;max-width:520px;">
+        Film yang dibuat tanpa riset naratif hanya menghibur. Ceramah agama tanpa riset psikologi
+        hanya menghakimi. Kampanye media sosial tanpa riset norma sosial hanya berisik.
+        <strong style="color:rgba(255,255,255,.65);">Riset ini memastikan semua pendekatan bekerja bersama, saling menguatkan,
+        menyentuh setiap lapisan kesadaran manusia Boyolali.</strong>
+      </div>
+    </div>
+    <div style="background:#292524;width:1px;height:120px;border-radius:1px;"></div>
+    <div style="display:flex;flex-direction:column;gap:10px;">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:.16em;color:#292524;text-transform:uppercase;margin-bottom:4px;">Lapisan Perubahan</div>
+      <div style="display:flex;gap:10px;align-items:center;"><div style="width:6px;height:6px;border-radius:50%;background:var(--film);flex-shrink:0;"></div><div style="font-size:12px;color:rgba(255,255,255,.45);">Kognitif — tahu dan paham</div></div>
+      <div style="display:flex;gap:10px;align-items:center;"><div style="width:6px;height:6px;border-radius:50%;background:var(--cult);flex-shrink:0;"></div><div style="font-size:12px;color:rgba(255,255,255,.45);">Emosional — merasakan dan peduli</div></div>
+      <div style="display:flex;gap:10px;align-items:center;"><div style="width:6px;height:6px;border-radius:50%;background:var(--reli);flex-shrink:0;"></div><div style="font-size:12px;color:rgba(255,255,255,.45);">Spiritual — meyakini sebagai nilai</div></div>
+      <div style="display:flex;gap:10px;align-items:center;"><div style="width:6px;height:6px;border-radius:50%;background:var(--soc);flex-shrink:0;"></div><div style="font-size:12px;color:rgba(255,255,255,.45);">Sosial — norma dan identitas</div></div>
+      <div style="display:flex;gap:10px;align-items:center;"><div style="width:6px;height:6px;border-radius:50%;background:var(--psy);flex-shrink:0;"></div><div style="font-size:12px;color:rgba(255,255,255,.45);">Behavioral — terbiasa &amp; otomatis</div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Departemen Komunikasi · Narasi, Budaya, Agama &amp; Psikologi Sosial · BRIN Boyolali · 2025–26</p>
+  <span>v1.0 — Riset Pra-Produksi</span>
+</footer>
+
+<script>
+document.querySelectorAll('.nl').forEach(a=>{
+  a.addEventListener('click',()=>{
+    document.querySelectorAll('.nl').forEach(x=>x.classList.remove('on'));
+    a.classList.add('on');
+  });
+});
+const secs=[...document.querySelectorAll('section[id],div.cover[id]')];
+const links=[...document.querySelectorAll('.nl[href^="#"]')];
+window.addEventListener('scroll',()=>{
+  let cur='';
+  secs.forEach(s=>{if(s.getBoundingClientRect().top<=60)cur=s.id;});
+  links.forEach(l=>{
+    l.classList.remove('on');
+    if(l.getAttribute('href')==='#'+cur)l.classList.add('on');
+  });
+});
+</script>
+</body>
+</html>
